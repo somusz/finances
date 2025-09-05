@@ -1,0 +1,48 @@
+{
+    "other": [
+        "fees",
+        "official",
+        "charity"
+    ],
+    "fun": [
+        "eatout",
+        "drink",
+        "entertainment",
+        "travel",
+        "booze"
+    ],
+    "bills": [
+        "subscription",
+        "internet",
+        "mobile",
+        "studentloan",
+        "hydro",
+        "gasbill",
+        "transportation"
+    ],
+    "home": [
+        "hardware",
+        "dollarstore",
+        "pet",
+        "supplies",
+        "security",
+        "durablegoods",
+        "furniture"
+    ],
+    "food": [
+        "bulk",
+        "groceries"
+    ],
+    "car": [
+        "gas",
+        "carloan",
+        "parking",
+        "parkingpermit"
+    ],
+    "mortgage": [
+        "regular"
+    ],
+    "child": [
+        "registeredprograms"
+    ]
+}

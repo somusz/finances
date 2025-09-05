@@ -1,0 +1,21 @@
+{
+    "other": {
+        "gift": []
+    },
+    "government": {
+        "federal": [],
+        "provincial": [],
+        "municipal": []
+    },
+    "interest": {
+        "interest": []
+    },
+    "rebate": {
+        "rebate": [],
+        "refund": []
+    },
+    "salary": {
+        "foobar": [],
+        "hello": []
+    }
+}

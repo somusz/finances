@@ -1,0 +1,48 @@
+{
+    "other": {
+        "fees": [ "bank fees" ],
+        "official": [ "passport" ],
+        "charity": [ "donation" ]
+    },
+    "fun": {
+        "eatout": [],
+        "drink": [],
+        "entertainment": [],
+        "travel": [],
+        "booze": [ "lcbo"]
+    },
+    "bills": {
+        "subscription": [ "music, streaming"],
+        "internet": [],
+        "mobile": [],
+        "studentloan": [],
+        "hydro": [],
+        "gasbill": [],
+        "transportation": [ "presto"]
+    },
+    "home": {
+        "hardware": [ "materials", "tools" ],
+        "dollarstore": [],
+        "pet": [],
+        "supplies": [ "medicine", "washing", "cleaning" ],
+        "security": [],
+        "durablegoods": [ "clothing", "kitchen", "household" ],
+        "furniture": []
+    },
+    "food": {
+        "bulk": [],
+        "groceries": []
+    },
+    "car": {
+        "gas": [],
+        "carloan": [],
+        "parking": [],
+        "parkingpermit": []
+    },
+    "mortgage": {
+        "regular": []
+    },
+    "child": {
+        "registeredprograms": []
+    }
+}

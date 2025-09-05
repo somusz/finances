@@ -1,0 +1,52 @@
+[
+  {
+    "id": "t1",
+    "date": "2023-12-15",
+    "info": "Year-end bonus",
+    "amount": 1500.00,
+    "account": "Checking",
+    "category": "salary",
+    "subcategory": "foobar",
+    "manual": false
+  },
+  {
+    "id": "t2",
+    "date": "2023-12-20",
+    "info": "Tax refund",
+    "amount": 750.50,
+    "account": "Savings",
+    "category": "rebate",
+    "subcategory": "refund",
+    "manual": false
+  },
+  {
+    "id": "t3",
+    "date": "2024-01-05",
+    "info": "Bank interest",
+    "amount": 25.75,
+    "account": "Savings",
+    "category": "interest",
+    "subcategory": "interest",
+    "manual": true
+  },
+  {
+    "id": "t4",
+    "date": "2024-01-10",
+    "info": "Birthday present from mom",
+    "amount": 100.00,
+    "account": "Checking",
+    "category": "other",
+    "subcategory": "gift",
+    "manual": true
+  },
+  {
+    "id": "t5",
+    "date": "2024-01-15",
+    "info": "Municipal tax credit",
+    "amount": 250.00,
+    "account": "Checking",
+    "category": "government",
+    "subcategory": "municipal",
+    "manual": false
+  }
+] 

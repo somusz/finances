@@ -1,0 +1,50 @@
+{
+    "asdf_costco": {
+        "key": "costco",
+        "institution": "asdf",
+        "card": "costco",
+        "network": "mastercard",
+        "type": "credit",
+        "headers": ["date", "info", "out", "in", "cardnum"]
+    },
+    "asdf_deposit": {
+        "key": "deposit",
+        "institution": "asdf",
+        "card": "asdf_debit",
+        "network": "visa",
+        "type": "debit",
+        "headers": ["date", "info", "out", "in"]
+    },
+    "cvnb_savings": {
+        "key": "savings",
+        "institution": "cvnb",
+        "card": null,
+        "network": null,
+        "type": "savings",
+        "headers": ["date", "info", "out", "in"]
+    },
+    "zx_credit": {
+        "key": "credit",
+        "institution": "zx",
+        "card": "zx_credit",
+        "network": "mastercard",
+        "type": "credit",
+        "headers": ["date", "info", "out", "in"]
+    },
+    "qwer": {
+        "key": "credit",
+        "institution": "qwer",
+        "card": "qwer",
+        "network": "mastercard",
+        "type": "debit",
+        "headers": ["date", "info", "out", "in"]
+    },
+    "abcd": {
+        "key": "credit",
+        "institution": "abcd",
+        "card": "abcd",
+        "network": "mastercard",
+        "type": "credit",
+        "headers": ["date", "info", "out", "in"]
+    }
+}
